@@ -3,7 +3,7 @@
 <h1 align="center">Hi 👋, I'm Shah Ahmad Raza</h1>
 
 <h3 align="center">
-Full Stack Developer (MERN) • React Developer • Backend Developer
+Software Engineer • Full Stack Developer (MERN) 
 </h3>
 
 <p align="center">
