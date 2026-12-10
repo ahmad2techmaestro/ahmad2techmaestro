@@ -1,104 +1,109 @@
-<!-- ========================= HERO SECTION ========================= -->
-
 <h1 align="center">Hi 👋, I'm Shah Ahmad Raza</h1>
 
 <h3 align="center">
-Software Engineer • Full Stack Developer (MERN) 
+Full Stack Developer (MERN) • AI Application Engineer
 </h3>
 
 <p align="center">
-I build scalable, responsive and user-friendly web applications using the MERN stack.
-Passionate about clean architecture, modern UI, REST APIs, and DevOps practices.
+I build full-stack products with a MERN core and add AI where it earns its place:
+agent workflows with human approval, retrieval over real data, and ML services that say when they don't know.
+Clean architecture, tested code, and honest UIs.
 </p>
 
 ---
 
-## 🚀 About Me
+## 🚀 About me
 
-- 💼 Full Stack Developer specializing in the **MERN Stack**
-- 🌱 Currently learning **Docker, CI/CD, AWS & System Design**
-- 🔭 Working on production-ready full-stack applications
-- 💡 Passionate about writing clean, maintainable and scalable code
-- 🤝 Open to Full Stack, React and Backend Developer opportunities
+- 💼 Full Stack Developer working across **React, Node.js, MongoDB** and **Python (FastAPI)** services
+- 🤖 Building **AI-powered apps**: LangGraph agents, RAG, tool calling, MCP servers and classical ML
+- 🧪 I test what I ship and label AI output as AI output
+- 🌱 Currently learning **AWS, CI/CD and system design**
+- 🤝 Open to Full Stack, React, Backend and AI-application roles
 - 📍 Gorakhpur, Uttar Pradesh, India
 
 ---
 
-## 💻 Tech Stack
+## 💻 Tech stack
 
 ### Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite" />
 </p>
 
 ### Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi" />
 </p>
 
-### Database
+### Databases and messaging
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb" />
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,redis" />
 </p>
 
-### DevOps & Cloud
+### AI and data
 
 <p>
-<img src="https://skillicons.dev/icons?i=docker,githubactions,linux,aws" />
+<img src="https://img.shields.io/badge/LangGraph-1c3c3c?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG-5b4bdb?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/MCP-111827?style=for-the-badge" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/PostGIS-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
-### Tools
+### DevOps and tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma" />
+<img src="https://skillicons.dev/icons?i=docker,githubactions,linux,git,github,postman,vscode,figma" />
 </p>
 
 ---
 
-# 🌟 Featured Projects
+# 🌟 Featured projects
 
-### 🚌 Blue Bus Ticket Booking App
+### 🏙️ [CivicSight AI](https://github.com/ahmad2techmaestro/CivicSight)
 
-Online bus ticket booking application with responsive UI and modern frontend.
+Infrastructure monitoring and decision support for city operations. Brings asset records, citizen complaints, computer-vision detections, GIS maps, IoT sensor data and forecasting into one role-based app. Forecasts show their method, interval and minimum data, and every consequential AI action needs human approval.
 
-**Tech Stack:** JavaScript • HTML • CSS
-
----
-
-### 🎬 Cinema Plus
-
-Movie browsing application with clean UI and responsive design.
-
-**Tech Stack:** JavaScript • HTML • CSS
+**Stack:** TypeScript • React • Node.js • MongoDB • PostGIS • Redis • FastAPI • Docker
 
 ---
 
-### 💼 Job Seeking App
+### 🛠️ [DevForge](https://github.com/ahmad2techmaestro/DevForge)
 
-Job portal for job seekers and recruiters.
+An AI engineering crew for your GitHub repositories. It indexes a repo, answers questions with file citations, audits it for security problems, and runs agent tasks that plan, code, test and review changes. You approve the plan and the final diff before anything is pushed.
 
-**Tech Stack:** JavaScript • Node.js • Express
-
----
-
-### 🌦 Weather App
-
-Weather forecasting application using Weather API.
-
-**Tech Stack:** JavaScript • REST API
+**Stack:** TypeScript • React • Node.js • Python • LangGraph • Docker
 
 ---
 
-### ⚙️ DevOps Lab
+### 🌦️ [WeatherX](https://github.com/ahmad2techmaestro/WeatherX)
 
-Hands-on experiments with Docker, Linux, GitHub Actions and deployment workflows.
+AI-powered weather and air-quality platform for any town or village in India, with live maps, forecasts and a grounded assistant. Estimates are labelled as guidance, not measurements.
+
+**Stack:** React 19 • Node.js • MongoDB • Gemini • LangGraph • MCP • FastAPI • scikit-learn
 
 ---
 
-# 📊 GitHub Stats
+### 🚌 [RaahiGo](https://github.com/ahmad2techmaestro/RaahiGO)
+
+Bus ticket booking platform: search across 18+ Indian cities, pick seats on a per-date seat map, and pay through Razorpay with server-side signature verification and pricing. Includes a wallet with an append-only ledger and seat locking with Redis Lua scripts.
+
+**Stack:** React • Redux • Node.js • Express • MongoDB • Redis
+
+---
+
+### More
+
+- 💼 [Job Seeking App](https://github.com/ahmad2techmaestro/Job-Seeking-App): job portal for job seekers and recruiters (JavaScript, Node.js, Express)
+- 🎬 [Cinema Plus](https://github.com/ahmad2techmaestro/Cinema-plus): movie browsing app with a responsive UI (JavaScript, HTML, CSS)
+
+---
+
+# 📊 GitHub stats
 
 <p align="center">
 
@@ -110,24 +115,23 @@ Hands-on experiments with Docker, Linux, GitHub Actions and deployment workflows
 
 <p align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ahmad2techmaestro&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com/?user=ahmad2techmaestro&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 ---
 
-# 📈 Current Focus
+# 📈 Current focus
 
-- ⚛️ Advanced React & Next.js
-- 🚀 Production-ready MERN Applications
-- 🐳 Docker & Containerization
-- 🔄 CI/CD with GitHub Actions
-- ☁️ AWS Deployment
-- 🧠 System Design
+- 🤖 Agentic AI with human-in-the-loop controls
+- 🔎 RAG and evaluation of AI output
+- 🐳 Docker, CI/CD with GitHub Actions
+- ☁️ AWS deployment
+- 🧠 System design
 
 ---
 
-# 🤝 Let's Connect
+# 🤝 Let's connect
 
 <p align="left">
 
